@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.FormularioController">
+   <children>
+      <Label layoutX="389.0" layoutY="20.0" text="Concentracion">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtConcentracion" layoutX="389.0" layoutY="41.0" />
+      <Label layoutX="211.0" layoutY="20.0" text="Nombre comercial">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtNombreComercial" layoutX="211.0" layoutY="41.0" />
+      <Label layoutX="35.0" layoutY="20.0" text="Tipo de producto">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="comboTipoProducto" layoutX="35.0" layoutY="41.0" onAction="#aplicarTipo" prefWidth="150.0" />
+      <Label layoutX="36.0" layoutY="80.0" text="Fecha de vencimiento">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtFechaVencimiento" layoutX="36.0" layoutY="101.0" />
+      <Label fx:id="lblCampoAdicional" layoutX="211.0" layoutY="78.0" text="Campo Adicional" visible="false">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="comboCampoAdicional" layoutX="211.0" layoutY="101.0" prefWidth="150.0" visible="false" />
+      <Button fx:id="btnAceptar" layoutX="36.0" layoutY="153.0" mnemonicParsing="false" onAction="#aceptar" prefHeight="36.0" prefWidth="96.0" text="Aceptar" />
+      <Button fx:id="btnCancelar" layoutX="180.0" layoutY="153.0" mnemonicParsing="false" onAction="#cancelar" prefHeight="36.0" prefWidth="96.0" text="Cancelar" />
+   </children>
+</AnchorPane>
